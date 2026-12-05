@@ -44,4 +44,4 @@ A clean, minimal iOS app for translating text between 25 languages — fully on-
 4. Build and run on simulator or device
 
 ## Screenshots
-<img src="launch.png" width="200"> <img src="input.png" width="200"> <img src="translated.png" width="200">
+![Translator app preview](translator-preview.png)
